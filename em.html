@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu.W</title>
+    <link rel="stylesheet" href="./css/em.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-SgOJa3DmI69IUzQ2PVdRZhwQ+dy64/BUtbMJw1MZ8t5HZApcHrRKUc4W0kG879m7" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="li-menu">
+                <button class="menu-button" onclick="abrirMenu()"> <i class="bi bi-list "></i></button>
+                <div id="menuLateral" class="sidebar">
+                    <div class="close">
+                        <a href="#" onclick="fecharMenu()"><i class="bi bi-x-lg"></i></a>
+                    </div>
+                    <hr >
+                    <div class="itens-li">
+                        <a href="#"><i class="bi bi-people-fill"></i>Turmas</a>
+                        <a href="home.html"><i class="bi bi-list-ol"></i>Contagens</a>
+                        <div class="container-hr">
+                            <hr>
+                        </div>
+                       
+                        <a href="#"><i class="bi bi-person-circle"></i>Meu perfil</a>
+                        <a href="#"><i class="bi bi-gear-wide-connected"></i>Configurações</a>
+                        <a href="#"><i class="bi bi-door-open"></i>Sair</a>
+                    </div>
+                  </div>
+            </div>
+            <div class="li">
+                <h2 class="titulo">MENU.W</h2>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <div class="voltar">
+            <a href="home.html"> <i class="bi bi-arrow-left"></i></a>
+        </div>
+        <div class="titulo-main">
+            <h1>Ensino Médio</h1>
+        </div>
+        <section>
+        <div class="card">
+            <div class="number">
+                <h1>1</h1>
+            </div>
+            <div class="elements-card">
+                <p>
+                    1 Ano do Ensino Médio
+                </p>
+                <a href="#" data-bs-toggle="modal" data-bs-target="#modal_1ano">Ver!!</a>
+            </div>
+        </div>
+        <div class="card">
+            <div class="number">
+                <h1>2</h1>
+            </div>
+            <div class="elements-card">
+                <p>
+                    2 Ano do Ensino Médio
+                </p>
+                <a href="">Ver!!</a>
+            </div>
+        </div>
+        <div class="card">
+            <div class="number">
+                <h1>3</h1>
+            </div>
+            <div class="elements-card">
+                <p>
+                    3 Ano do Ensino Médio
+                </p>
+                <a href="">Ver!!</a>
+            </div>
+        </div>
+    </section>
+    </main>
+    <div class="modal fade" id="modal_1ano" tabindex="-1" aria-labelledby="modal1AnoLabel" aria-hidden="true">
+        <div class="modal-dialog modal-fullscreen-sm-down">
+          <div class="modal-content">
+            <div class="header_modal">
+                <h5 >1º Ano do Ensino Fundamental</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
+            </div>
+              
+           
+            <div class="modal-body">
+              <p>Aqui vai o conteúdo que você quiser exibir no modal...</p>
+            </div>
+            <div class="modal-footer">
+            </div>
+          </div>
+        </div>
+      </div>
+
+
+
+    <script src="./script/script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/js/bootstrap.bundle.min.js" integrity="sha384-j1CDi7MgGQ12Z7Qab0qlWQ/Qqz24Gc6BM0thvEMVjHnfYGF0rmFCozFSxQBxwHKO" crossorigin="anonymous"></script>
+</body>
+</html>
